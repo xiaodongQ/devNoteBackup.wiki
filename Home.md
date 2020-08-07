@@ -1,6 +1,6 @@
 Welcome to the devNoteBackup wiki!
 
-## 章节说明
+## 章节目录说明
 
 ```
 .
